@@ -1,4 +1,4 @@
-# MethodTracker Setup and Usage
+# Method Tracker Setup and Usage
 
 This document explains how to integrate **MethodTracker** into your tests and use it together with the [Method Tracker Visualizer extension](https://marketplace.visualstudio.com/items?itemName=MirkoSangrigoli.MethodTrackerVisualizer).
 
